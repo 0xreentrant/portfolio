@@ -10,6 +10,11 @@ export const companies: Company[] = [
   { name: 'AITV / Agentcoin', href: 'https://aitv.gg', src: '/logos/aitv-icon.png' },
   { name: '10th Planet', href: 'https://www.10thplanetdenver.com', src: '/logos/10th-planet.png' },
   {
+    name: '3xcalibur',
+    href: 'https://twitter.com/3xcalibur69',
+    src: '/logos/3xcalibur.png',
+  },
+  {
     name: 'Lumena Inc',
     href: 'https://www.linkedin.com/company/23720749/',
     src: '/logos/lumena-linkedin.png',
