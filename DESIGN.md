@@ -2,7 +2,7 @@
 
 ## Visual Theme
 
-Abrantes dark canvas hybrid: `#141414` body, `#dedede` ink, Switzer, dual kickers violet `#c2a8ff` + yellow `#ffef93`. Split portrait hero, Spatino Info / Companies / Contact rhythm. Signature motion: random cycle on the hero word **teaches** (tracking, flip, wave, clip, blur-in, fade-up).
+Abrantes dark canvas hybrid: `#141414` body, `#dedede` ink, Switzer, violet `#c2a8ff` + yellow `#ffef93`. Split portrait hero, Spatino Info / Companies / Contact rhythm. Signature motion: random cycle on the hero word **teaches** (tracking, flip, wave, clip, blur-in, fade-up).
 
 Physical scene: evening desk browser, low ambient light, calm professional mood - dark theme required.
 
@@ -38,8 +38,8 @@ Fluid display: `--text-5xl: clamp(56px…88px)` at `-0.04em`. Hero muted phrases
 
 ## Components
 
-- Header: brand + nav + pill Contact
-- Hero: dual-accent kicker, person-first H1 with animated **teaches**, portrait
+- Header: left-aligned nav + pill Contact
+- Hero: person-first H1 with animated **teaches** in `--accent-violet`, portrait
 - Info: sticky label + prose
 - Companies: logo strip (grayscale idle, color on hover)
 - Contact band: surface fill, large mail link
@@ -62,11 +62,12 @@ Logo hover: opacity/filter/translate, reduced-motion safe.
 
 ## Do / Don't
 
-Do: dark canvas, Switzer, dual kickers, person-first hero, reachable contact, letter cycle on **teaches**.
+Do: dark canvas, Switzer, person-first hero, reachable contact, letter cycle on **teaches**.
 Don't: cream body, showcase review pages, product card grids in v1, gradient text, bounce/elastic easing, motion-gated blank sections.
 
 ## Changelog
 
 | Date | Change |
 |------|--------|
+| 2026-10-16 | Header is a left-aligned nav with the contact pill on the right. Removed the hero kicker. Hero word **teaches** stays `--accent-violet`. |
 | 2026-09-28 | Promoted L11 random-cycle hybrid to production homepage; removed assets-src showcases; assets under `public/` + `src/styles`. |

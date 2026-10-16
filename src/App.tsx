@@ -19,9 +19,6 @@ export default function App() {
         Skip to content
       </a>
       <header className="rail nav">
-        <a className="brand" href="#">
-          Alexander Perez
-        </a>
         <nav className="nav-links" aria-label="Main">
           <a href="#" aria-current="page">
             Home
@@ -40,13 +37,8 @@ export default function App() {
         <section className="rail hero">
           <div className="hero-grid">
             <div>
-              <p className="kicker">
-                <span className="v">Engineer who teaches</span>
-                {' · '}
-                <span className="y">AI for non-technical leaders</span>
-              </p>
               <h1 className="h1">
-                Engineer <span className="mute">who</span> <TeachesWord />{' '}
+                Engineer <span className="mute">who</span> <TeachesWord text="teaches" />{' '}
                 <span className="mute">AI without</span> jargon{' '}
                 <span className="mute">or</span> shame.
               </h1>

@@ -1,13 +1,31 @@
 /* Play-once letter motions for "teaches" on the H1 hybrid shell.
    Default state is always readable. Modes are applied via data-mode on .anim-word. */
 
-.anim-word {
+.anim-slot {
   display: inline-block;
+  position: relative;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+
+.anim-sizer {
+  visibility: hidden;
+  letter-spacing: -0.04em;
+}
+
+.anim-sizer .letter {
+  display: inline-block;
+}
+
+.anim-word {
+  position: absolute;
+  left: 0;
+  top: 0;
   white-space: nowrap;
   perspective: 480px;
   transform-style: preserve-3d;
   letter-spacing: -0.04em;
-  color: var(--foreground);
+  color: var(--accent-violet);
   transform-origin: center;
 }
 
@@ -78,17 +96,14 @@
   0% {
     letter-spacing: -0.06em;
     transform: scale(1);
-    color: var(--foreground);
   }
   42% {
     letter-spacing: 0.14em;
     transform: scale(1.02);
-    color: var(--accent-violet);
   }
   100% {
     letter-spacing: -0.04em;
     transform: scale(1);
-    color: var(--foreground);
   }
 }
 
@@ -130,6 +145,5 @@
     clip-path: inset(0 0 0 0) !important;
     transform: none !important;
     letter-spacing: -0.04em !important;
-    color: var(--foreground) !important;
   }
 }
