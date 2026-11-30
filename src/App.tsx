@@ -38,14 +38,14 @@ export default function App() {
           <div className="hero-grid">
             <div>
               <h1 className="h1">
-                Engineer <span className="mute">who</span> <TeachesWord text="teaches" />{' '}
-                <span className="mute">AI without</span> jargon{' '}
-                <span className="mute">or</span> shame.
+                <span className="mark">Full-stack</span>{' '}
+                <span className="mute">engineer.</span>{' '}
+                <span className="mark">AI-enabled</span>{' '}
+                <span className="mute">and</span> <TeachesWord text="real-world" />{' '}
+                <span className="mute">experienced.</span>
               </h1>
               <p className="lede">
-                Twelve years shipping products and leading frontend teams. Then
-                security research. Now helping non-technical leaders close the gap
-                between AI rollout and routine.
+                Empathetic and end-user oriented. 15+ years shipping products and owning development, end-to-end.
               </p>
             </div>
             <div className="portrait">
@@ -76,7 +76,7 @@ export default function App() {
             <p className="section-label">Companies</p>
             <p className="prose">
               Places I've shipped - engineering, security research, and founding
-              work. Logos only where a public mark exists.
+              work.
             </p>
           </div>
           <ul className="logos">
