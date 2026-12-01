@@ -1,0 +1,20 @@
+# Manual tests
+
+## Nav
+
+- [ ] Text links are underlined on home and on an article: nav, Contact pill, "Read the articles", "Read more", mail, and in-article links. Article preview cards and company logos are not underlined.
+- [ ] Articles is the current page on `/articles.html`. Home is the current page on `/`.
+- [ ] From articles, About, Companies, and Contact land on the matching home sections.
+
+## Articles
+
+- [ ] Home Writing shows the newest piece (December 1, 2026 Qalm built) with date, title, and dek, in the column under "Notes on...". "Read the articles" is white. The preview opens that article. The right-aligned "Read more" link and "Read the articles" both open the index.
+- [ ] `/articles.html` lists six pieces (Qalm built first, then Qalm launch, mocks, Blake P3-P1) with date, title, and dek.
+- [ ] Opening a list item loads `/articles.html?slug=...` with the matching title, date, and body in the site theme.
+- [ ] "All articles" returns to the index. Unknown slugs show a not-found state with a back link.
+- [ ] Qalm launch piece has no LinkedIn post link; qalm.work and the media email are on-page links. New Qalm built piece shows five screenshots (four Qalm demos plus the workspace photo) with captions and third-party research links.
+- [ ] Blake pieces link to getblake.link. Mocks piece has in-article anchors and third-party reference links.
+
+## Deploy
+
+- [ ] A push to `main` publishes https://gitresethard.com and https://www.gitresethard.com. https://iknowai.co still loads.

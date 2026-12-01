@@ -1,37 +1,18 @@
+import { SiteHeader } from '@/components/SiteHeader'
 import { TeachesWord } from '@/components/TeachesWord'
+import { articles } from '@/data/articles'
 import { companies } from '@/data/companies'
 
-function ContactIcon() {
-  return (
-    <svg viewBox="0 0 16 16" aria-hidden="true">
-      <path
-        fill="currentColor"
-        d="M3 8h8.2L8.1 4.9l.9-.9L14 8l-5 4-.9-.9L11.2 8H3z"
-      />
-    </svg>
-  )
-}
+const latestArticle = articles.reduce((latest, article) =>
+  article.dateIso > latest.dateIso ? article : latest,
+)
+
+const latestHref = `/articles.html?slug=${encodeURIComponent(latestArticle.slug)}`
 
 export default function App() {
   return (
     <>
-      <a className="skip" href="#main">
-        Skip to content
-      </a>
-      <header className="rail nav">
-        <nav className="nav-links" aria-label="Main">
-          <a href="#" aria-current="page">
-            Home
-          </a>
-          <a href="#about">About</a>
-          <a href="#companies">Companies</a>
-          <a href="#contact">Contact</a>
-        </nav>
-        <a className="pill" href="mailto:hello@iknowai.co">
-          Contact
-          <ContactIcon />
-        </a>
-      </header>
+      <SiteHeader page="home" />
 
       <main id="main">
         <section className="rail hero">
@@ -90,11 +71,39 @@ export default function App() {
           </ul>
         </section>
 
+        <section className="rail section" id="writing">
+          <div className="section-head writing-head">
+            <p className="section-label">Writing</p>
+            <div className="writing-copy">
+              <p className="prose">
+                Notes on products, craft, and the systems underneath them.{' '}
+                <a href="/articles.html">Read the articles</a>.
+              </p>
+              <div className="writing-feature">
+                <ul className="article-list home-latest">
+                  <li>
+                    <a className="article-list-link" href={latestHref}>
+                      <span className="article-list-date">{latestArticle.dateLabel}</span>
+                      <span className="article-list-title">{latestArticle.title}</span>
+                      {latestArticle.dek ? (
+                        <span className="article-list-dek">{latestArticle.dek}</span>
+                      ) : null}
+                    </a>
+                  </li>
+                </ul>
+                <a className="writing-more" href="/articles.html">
+                  Read more
+                </a>
+              </div>
+            </div>
+          </div>
+        </section>
+
         <footer className="contact-band" id="contact">
           <div className="rail">
             <h2 className="contact-h2">Connect, collaborate, or just say hello</h2>
-            <a className="mail" href="mailto:hello@iknowai.co">
-              hello@iknowai.co
+            <a className="mail" href="mailto:alexanderlperez@gmail.com">
+              alexanderlperez@gmail.com
             </a>
           </div>
         </footer>

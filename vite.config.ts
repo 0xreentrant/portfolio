@@ -12,4 +12,12 @@ export default defineConfig({
       '@': path.resolve(root, './src'),
     },
   },
+  build: {
+    rollupOptions: {
+      input: {
+        main: path.resolve(root, 'index.html'),
+        articles: path.resolve(root, 'articles.html'),
+      },
+    },
+  },
 })
