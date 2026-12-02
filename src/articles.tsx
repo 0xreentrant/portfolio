@@ -3,6 +3,9 @@ import { StrictMode, useEffect } from 'react'
 import { createRoot } from 'react-dom/client'
 import { SiteHeader } from '@/components/SiteHeader'
 import { articles, getArticle } from '@/data/articles'
+import { animateFavicon } from './favicon'
+
+animateFavicon()
 
 function articleHref(slug: string) {
   return `/articles.html?slug=${encodeURIComponent(slug)}`

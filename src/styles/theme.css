@@ -130,6 +130,7 @@ p {
   font-size: var(--text-sm);
   font-weight: 500;
   transition: transform 0.2s var(--ease);
+  text-decoration: none;
 }
 
 .pill:hover {

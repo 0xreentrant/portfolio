@@ -5,6 +5,7 @@
 - [ ] Text links are underlined on home and on an article: nav, Contact pill, "Read the articles", "Read more", mail, and in-article links. Article preview cards and company logos are not underlined.
 - [ ] Articles is the current page on `/articles.html`. Home is the current page on `/`.
 - [ ] From articles, About, Companies, and Contact land on the matching home sections.
+- [ ] Browser tab shows the animated Elmo GIF favicon on home and articles.
 
 ## Articles
 

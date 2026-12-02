@@ -20,6 +20,11 @@ const qalmCover = {
   alt: 'Qalm. A quieter place to work.',
 }
 
+const mocksCover = {
+  src: '/articles/mocks-cover.png',
+  alt: 'Diagram: simple smoke tests call the third-party contracts that the app\'s features touch',
+}
+
 function QalmBuiltBody() {
   return (
     <>
@@ -580,6 +585,20 @@ function Blake3Body() {
   )
 }
 
+function MocksFigure({ src, alt, caption }: { src: string; alt: string; caption: string }) {
+  // Diagrams are small raster images; keep them at natural size instead of stretching to the column.
+  return (
+    <figure style={{ textAlign: 'center' }}>
+      <img
+        src={src}
+        alt={alt}
+        style={{ width: 'auto', maxWidth: '100%', display: 'block', margin: '0 auto' }}
+      />
+      <figcaption>{caption}</figcaption>
+    </figure>
+  )
+}
+
 function MocksBody() {
   return (
     <>
@@ -617,6 +636,14 @@ function MocksBody() {
         happy paths and even some edge cases. All tests passed. It is time to celebrate. But when
         you try to run the deployed example, something unsavory emerges.
       </p>
+      <figure style={{ textAlign: 'center' }}>
+        <img
+          src="/articles/mocks-all-tests-green.png"
+          alt="A test suite with every test passing, shown in green"
+          style={{ display: 'block', margin: '0 auto' }}
+        />
+        <figcaption>All tests green, until the deployed example says otherwise</figcaption>
+      </figure>
       <blockquote>
         <p>
           Note: Before you hire a firm to audit your code, make sure to fully deploy your code to a
@@ -674,21 +701,41 @@ function MocksBody() {
         If your contracts interface with third-party code, ensure to run manual or scripted tests
         for each feature. If mocks were passing but the tests fail, there is an issue with the mock.
       </p>
+      <MocksFigure
+        src="/articles/mocks-smoke-tests.png"
+        alt="Diagram: simple smoke tests call the third-party contracts that the app's features touch"
+        caption="Simple smoke tests exercise each feature that touches a third-party contract"
+      />
       <h3>Manual testing on a testnet</h3>
       <p>
         Run tests on a testnet to ensure that all features that interact with third-party systems
         work. It is more accessible, but it may require amassing gas tokens.
       </p>
+      <MocksFigure
+        src="/articles/mocks-manual-tests.png"
+        alt="Diagram: manually exercising features against third-party contracts on a testnet"
+        caption="Manual testing against a live testnet"
+      />
       <h3>Forking tests</h3>
       <p>
         Fork a live chain and run a local version. This gives more control and speed, but tests may
         take longer compared to mocking tests.
       </p>
+      <MocksFigure
+        src="/articles/mocks-forking-tests.png"
+        alt="Diagram: a live testnet is forked locally and automated tests run against the local fork"
+        caption="Fork a live network locally and run automated tests against it"
+      />
       <h3>Live integration tests</h3>
       <p>
         Integration tests on a live testnet offer the most assurance of correctness, with all
         components deployed and no mocks. You will need testnet gas tokens for every run.
       </p>
+      <MocksFigure
+        src="/articles/mocks-integration-tests.png"
+        alt="Diagram: automated integration tests running against contracts deployed on a live testnet"
+        caption="Integration tests against a fully deployed testnet"
+      />
       <h2>Conclusion</h2>
       <p>
         Mocks are helpful but come with tradeoffs. To avoid false positives, increase assurances by
@@ -726,6 +773,7 @@ export const articles: Article[] = [
     dateLabel: 'September 4, 2024',
     dateIso: '2024-09-04',
     dek: 'Green checkmarks are not the same as confidence. When mocks diverge from the real world, protocols ship false positives.',
+    cover: mocksCover,
     body: <MocksBody />,
   },
   {
