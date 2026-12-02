@@ -7,6 +7,7 @@ export type Article = {
   dateIso: string
   dek?: string
   cover?: { src: string; alt: string }
+  thumbnail?: { src: string; alt: string }
   body: ReactNode
 }
 
@@ -18,6 +19,11 @@ const blakeCover = {
 const qalmCover = {
   src: '/articles/qalm-cover.jpg',
   alt: 'Qalm. A quieter place to work.',
+}
+
+const qalmBuiltThumbnail = {
+  src: '/articles/qalm-friction-free.webp',
+  alt: 'Easy to learn. Grows with you.',
 }
 
 const mocksCover = {
@@ -361,7 +367,7 @@ function Blake1Body() {
   return (
     <>
       <p>
-        Blake is in open beta at <a href="https://getblake.link">https://getblake.link</a>. If you
+        Blake is in open beta at <a href="https://blake.gitresethard.com/">https://blake.gitresethard.com/</a>. If you
         have thoughts or suggestions, leave a note and I will talk through it with you.
       </p>
       <p>
@@ -429,7 +435,7 @@ function Blake1Body() {
       </p>
       <h2>What is next</h2>
       <p>
-        Blake is in open beta at <a href="https://getblake.link">https://getblake.link</a>. I will
+        Blake is in open beta at <a href="https://blake.gitresethard.com/">https://blake.gitresethard.com/</a>. I will
         keep posting updates that range from more to less technical:
       </p>
       <ul>
@@ -445,7 +451,7 @@ function Blake2Body() {
   return (
     <>
       <p>
-        Blake is in open beta at <a href="https://getblake.link">https://getblake.link</a>. If you
+        Blake is in open beta at <a href="https://blake.gitresethard.com/">https://blake.gitresethard.com/</a>. If you
         have thoughts or suggestions, leave a note and I will talk through it with you.
       </p>
       <p>
@@ -527,7 +533,7 @@ function Blake3Body() {
   return (
     <>
       <p>
-        Blake is in open beta at <a href="https://getblake.link">https://getblake.link</a>. If you
+        Blake is in open beta at <a href="https://blake.gitresethard.com/">https://blake.gitresethard.com/</a>. If you
         have thoughts or suggestions, leave a note and I will talk through it with you.
       </p>
       <p>
@@ -756,6 +762,7 @@ export const articles: Article[] = [
     dateLabel: 'December 1, 2026',
     dateIso: '2026-12-01',
     dek: 'Qalm was built to allow the talent and skills of neurodivergent workers to shine. No fancy colors, no streaks. Just what\'s necessary to do. Everything else that could get in the way disappears.',
+    thumbnail: qalmBuiltThumbnail,
     body: <QalmBuiltBody />,
   },
   {

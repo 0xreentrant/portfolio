@@ -14,10 +14,10 @@
 - [ ] Opening a list item loads `/articles.html?slug=...` with the matching title, date, and body in the site theme.
 - [ ] "All articles" returns to the index. Unknown slugs show a not-found state with a back link.
 - [ ] Qalm launch piece has no LinkedIn post link; qalm.work and the media email are on-page links. New Qalm built piece shows five screenshots (four Qalm demos plus the workspace photo) with captions and third-party research links.
-- [ ] Blake pieces link to getblake.link. Mocks piece has in-article anchors and third-party reference links.
+- [ ] Blake pieces link to blake.gitresethard.com. Mocks piece has in-article anchors and third-party reference links.
 - [ ] Each Blake piece (P1-P3) shows the Blake cover image above its body, with alt text describing the cover.
 - [ ] The Qalm launches piece shows the "A quieter place to work" cover image above its body, with alt text describing the cover.
-- [ ] The articles index shows a full-height cover thumbnail for each covered piece (Qalm launches, Blake P3-P1) to the left of its date, title, and dek, with the image proportional and not squashed.
+- [ ] The articles index shows a full-height cover thumbnail for each covered piece (Qalm built, Qalm launches, Blake P3-P1) to the left of its date, title, and dek, with the image proportional and not squashed. The Qalm built thumbnail is the friction-free webp, and its detail page shows no cover image above the body.
 
 ## Deploy
 
