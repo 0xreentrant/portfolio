@@ -6,7 +6,7 @@ export type Company = {
 
 export const companies: Company[] = [
   { name: 'Qalm', href: 'https://qalm.work', src: '/logos/qalm.png' },
-  { name: 'iknowai', href: 'https://iknowai.co', src: '/logos/iknowai-linkedin.png' },
+  { name: 'iknowai', href: 'https://iknowai.co', src: '/logos/iknowai.png' },
   { name: 'AITV / Agentcoin', href: 'https://aitv.gg', src: '/logos/aitv-icon.png' },
   { name: '10th Planet', href: 'https://www.10thplanetdenver.com', src: '/logos/10th-planet.png' },
   {
