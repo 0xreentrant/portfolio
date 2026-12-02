@@ -1,4 +1,6 @@
 import type { ReactNode } from 'react'
+import { PriceOracleBody } from './priceOracle'
+import { ZksyncBootloaderBody } from './zksyncBootloader'
 
 export type Article = {
   slug: string
@@ -29,6 +31,16 @@ const qalmBuiltThumbnail = {
 const mocksCover = {
   src: '/articles/mocks-cover.png',
   alt: 'Diagram: simple smoke tests call the third-party contracts that the app\'s features touch',
+}
+
+const oracleThumbnail = {
+  src: '/articles/oracle-manipulation.png',
+  alt: 'An attacker swaps 300 WETH for 374 INV on a thin SushiSwap pool and the INV price jumps along the constant-product curve',
+}
+
+const zksyncThumbnail = {
+  src: '/articles/zksync-block-processing.png',
+  alt: 'Bootloader and processing blocks: decommit the bootloader, fill EVM memory with transactions, then charge, validate, and execute each one',
 }
 
 function QalmBuiltBody() {
@@ -775,15 +787,6 @@ export const articles: Article[] = [
     body: <QalmBody />,
   },
   {
-    slug: 'mocks-in-protocol-tests',
-    title: 'Mocks in your web3 protocol tests fool you',
-    dateLabel: 'September 4, 2024',
-    dateIso: '2024-09-04',
-    dek: 'Green checkmarks are not the same as confidence. When mocks diverge from the real world, protocols ship false positives.',
-    cover: mocksCover,
-    body: <MocksBody />,
-  },
-  {
     slug: 'building-blake-p3',
     title: 'Building Blake, P3 - The one where I build a landing page with help from AI',
     dateLabel: 'September 3, 2024',
@@ -809,6 +812,33 @@ export const articles: Article[] = [
     dek: 'Why I started Blake as a public proof of full-stack craft, and the stack behind the bookmark-sharing assistant.',
     cover: blakeCover,
     body: <Blake1Body />,
+  },
+  {
+    slug: 'price-oracle-attacks-will-get-you-rekt-p1',
+    title: 'Price Oracle Attacks Will Get You Rekt, P.1',
+    dateLabel: 'May 1, 2024',
+    dateIso: '2024-05-01',
+    dek: 'What could go wrong when using trusted price feeds?',
+    thumbnail: oracleThumbnail,
+    body: <PriceOracleBody />,
+  },
+  {
+    slug: 'testing-zksync-bootloader',
+    title: 'Testing the zkSync Era bootloader',
+    dateLabel: 'February 8, 2024',
+    dateIso: '2024-02-08',
+    dek: 'What does it take to test the security of a blockchain\'s most important core smart-contract?',
+    thumbnail: zksyncThumbnail,
+    body: <ZksyncBootloaderBody />,
+  },
+  {
+    slug: 'mocks-in-protocol-tests',
+    title: 'Mocks in your web3 protocol tests fool you',
+    dateLabel: 'October 19, 2023',
+    dateIso: '2023-10-19',
+    dek: 'Green checkmarks are not the same as confidence. When mocks diverge from the real world, protocols ship false positives.',
+    cover: mocksCover,
+    body: <MocksBody />,
   },
 ]
 

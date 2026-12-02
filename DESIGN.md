@@ -43,7 +43,7 @@ Fluid display: `--text-5xl: clamp(56px…88px)` at `-0.04em`. Hero muted phrases
 - Info: sticky label + prose
 - Companies: logo strip (grayscale idle, color on hover)
 - Contact band: surface fill, large mail link
-- Articles: index of pieces on `/articles.html`, detail via `?slug=`. Same rail and type as home prose. Home Writing shows the newest piece with the same date, title, and dek preview, in the column under the notes line, and a right-aligned Read more link to the articles index. Includes the Qalm built piece, the Qalm launch piece, plus the four gitresethard.com posts (Blake P1-P3, mocks). No outbound LinkedIn post links; expired CDN images omitted, local article screenshots under `public/articles/`.
+- Articles: index of pieces on `/articles.html`, detail via `?slug=`. Same rail and type as home prose. Home Writing shows the newest piece with the same date, title, and dek preview, in the column under the notes line, and a right-aligned Read more link to the articles index. Includes the Qalm built piece, the Qalm launch piece, the three 0xreentrant.github.io posts (price oracle P1, zkSync bootloader, mocks) with their published dates, plus Blake P1-P3. No outbound LinkedIn post links; local article images under `public/articles/`.
 
 ## Motion
 
@@ -70,6 +70,7 @@ Don't: cream body, showcase review pages, product card grids in v1, gradient tex
 
 | Date | Change |
 |------|--------|
+| 2026-12-02 | Imported the zkSync bootloader and price-oracle posts from 0xreentrant.github.io. Article dates follow that site's published dates, including mocks on October 19, 2023. |
 | 2026-12-01 | Text links are underlined. Company logo links stay bare because they are images. |
 | 2026-12-01 | Home Writing shows the newest article as the same date, title, and dek preview used on the articles index. |
 | 2026-12-01 | Added the Qalm built piece imported from the Qalm task note (December 1, 2026), with five local screenshots including the workspace photo. |
