@@ -43,7 +43,7 @@ Fluid display: `--text-5xl: clamp(56px…88px)` at `-0.04em`. Hero muted phrases
 - Info: sticky label + prose
 - Companies: logo strip (grayscale idle, color on hover)
 - Contact band: surface fill, large mail link
-- Articles: index of pieces on `/articles.html`, detail via `?slug=`. Same rail and type as home prose. Home Writing shows the newest piece with the same date, title, and dek preview, in the column under the notes line, and a right-aligned Read more link to the articles index. Includes the Qalm built piece, the Qalm launch piece, the three 0xreentrant.github.io posts (price oracle P1, zkSync bootloader, mocks) with their published dates, plus Blake P1-P3. No outbound LinkedIn post links; local article images under `public/articles/`.
+- Articles: index of pieces on `/articles.html`, detail via `?slug=`. Same rail and type as home prose. Home Writing shows the newest piece with the same date, title, and dek preview, in the column under the notes line, and a right-aligned Read more link to the articles index. Includes the Qalm built piece, the Qalm launch piece, the three 0xreentrant.github.io posts (price oracle P1, zkSync bootloader, mocks) with their published dates, Blake P1-P3, and the five 2015 devbrainhack posts from the March 14, 2018 Wayback capture of alexanderlperez.com. No outbound LinkedIn post links; local article images under `public/articles/`.
 
 ## Motion
 

@@ -1,4 +1,5 @@
 import type { ReactNode } from 'react'
+import { devbrainhackArticles } from './devbrainhack'
 import { PriceOracleBody } from './priceOracle'
 import { ZksyncBootloaderBody } from './zksyncBootloader'
 
@@ -840,6 +841,7 @@ export const articles: Article[] = [
     cover: mocksCover,
     body: <MocksBody />,
   },
+  ...devbrainhackArticles,
 ]
 
 export function getArticle(slug: string | null) {
