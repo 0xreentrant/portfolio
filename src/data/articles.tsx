@@ -22,7 +22,7 @@ const qalmCover = {
 }
 
 const qalmBuiltThumbnail = {
-  src: '/articles/qalm-friction-free.webp',
+  src: '/articles/qalm-friction-free-poster.jpg',
   alt: 'Easy to learn. Grows with you.',
 }
 

@@ -20,14 +20,16 @@ function ArticlesIndex() {
           Writing on products, craft, and the systems underneath them.
         </p>
         <ul className="article-list">
-          {articles.map((article) => (
+          {articles.map((article) => {
+            const thumb = article.thumbnail ?? article.cover
+            return (
             <li key={article.slug}>
               <a className="article-list-link" href={articleHref(article.slug)}>
-                {article.cover ? (
+                {thumb ? (
                   <img
                     className="article-cover-thumb"
-                    src={article.cover.src}
-                    alt={article.cover.alt}
+                    src={thumb.src}
+                    alt={thumb.alt}
                     width={288}
                     height={162}
                     loading="lazy"
@@ -40,7 +42,8 @@ function ArticlesIndex() {
                 </span>
               </a>
             </li>
-          ))}
+            )
+          })}
         </ul>
       </div>
     </main>
