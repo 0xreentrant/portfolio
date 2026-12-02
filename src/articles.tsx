@@ -20,9 +20,21 @@ function ArticlesIndex() {
           {articles.map((article) => (
             <li key={article.slug}>
               <a className="article-list-link" href={articleHref(article.slug)}>
-                <span className="article-list-date">{article.dateLabel}</span>
-                <span className="article-list-title">{article.title}</span>
-                {article.dek ? <span className="article-list-dek">{article.dek}</span> : null}
+                {article.cover ? (
+                  <img
+                    className="article-cover-thumb"
+                    src={article.cover.src}
+                    alt={article.cover.alt}
+                    width={288}
+                    height={162}
+                    loading="lazy"
+                  />
+                ) : null}
+                <span className="article-list-text">
+                  <span className="article-list-date">{article.dateLabel}</span>
+                  <span className="article-list-title">{article.title}</span>
+                  {article.dek ? <span className="article-list-dek">{article.dek}</span> : null}
+                </span>
               </a>
             </li>
           ))}
@@ -62,6 +74,11 @@ function ArticleDetail({ slug }: { slug: string }) {
         <h1 className="article-title">{article.title}</h1>
         <p className="article-date">{article.dateLabel}</p>
         {article.dek ? <p className="article-dek">{article.dek}</p> : null}
+        {article.cover ? (
+          <figure>
+            <img src={article.cover.src} alt={article.cover.alt} />
+          </figure>
+        ) : null}
         {article.body}
       </article>
     </main>

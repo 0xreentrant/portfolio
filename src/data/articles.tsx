@@ -6,7 +6,18 @@ export type Article = {
   dateLabel: string
   dateIso: string
   dek?: string
+  cover?: { src: string; alt: string }
   body: ReactNode
+}
+
+const blakeCover = {
+  src: '/articles/blake-cover.jpg',
+  alt: 'Blake. An example JavaScript SaaS built with Next.js, PostgreSQL, and Vercel on the cloud',
+}
+
+const qalmCover = {
+  src: '/articles/qalm-cover.jpg',
+  alt: 'Qalm. A quieter place to work.',
 }
 
 function QalmBuiltBody() {
@@ -706,6 +717,7 @@ export const articles: Article[] = [
     dateLabel: 'November 24, 2026',
     dateIso: '2026-11-24',
     dek: 'Built by neurodivergent maker Alexander Perez, Qalm helps knowledge workers get tasks out of their heads, reduce cognitive load and return to work without process theater.',
+    cover: qalmCover,
     body: <QalmBody />,
   },
   {
@@ -722,6 +734,7 @@ export const articles: Article[] = [
     dateLabel: 'September 3, 2024',
     dateIso: '2024-09-03',
     dek: 'Landing pages as interactive ads, Dribbble as a jumping-off point, and ChatGPT as a sketch partner for Blake.',
+    cover: blakeCover,
     body: <Blake3Body />,
   },
   {
@@ -730,6 +743,7 @@ export const articles: Article[] = [
     dateLabel: 'June 25, 2024',
     dateIso: '2024-06-25',
     dek: 'Notion, Spotify, and Fitts\'s Law as references for a list-first bookmark product that works on mobile.',
+    cover: blakeCover,
     body: <Blake2Body />,
   },
   {
@@ -738,6 +752,7 @@ export const articles: Article[] = [
     dateLabel: 'June 5, 2024',
     dateIso: '2024-06-05',
     dek: 'Why I started Blake as a public proof of full-stack craft, and the stack behind the bookmark-sharing assistant.',
+    cover: blakeCover,
     body: <Blake1Body />,
   },
 ]

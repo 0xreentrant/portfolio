@@ -566,6 +566,41 @@ p {
   color: var(--accent-violet);
 }
 
+.article-list-text {
+  display: grid;
+  gap: 8px;
+  min-width: 0;
+}
+
+.article-cover-thumb {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  border: 1px solid var(--rule);
+  border-radius: 8px;
+}
+
+.article-list-link:has(.article-cover-thumb) {
+  grid-template-columns: minmax(0, 50%) minmax(0, 1fr);
+  align-items: stretch;
+  column-gap: 20px;
+}
+
+.article-list-link:has(.article-cover-thumb) .article-list-text {
+  align-self: center;
+}
+
+@media (max-width: 560px) {
+  .article-list-link:has(.article-cover-thumb) {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .article-cover-thumb {
+    width: 100%;
+    height: auto;
+    max-width: 320px;
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
