@@ -1,3 +1,4 @@
+import { useEffect } from 'react'
 import { SiteHeader } from '@/components/SiteHeader'
 import { TeachesWord } from '@/components/TeachesWord'
 import { articles } from '@/data/articles'
@@ -10,6 +11,11 @@ const latestArticle = articles.reduce((latest, article) =>
 const latestHref = `/articles.html?slug=${encodeURIComponent(latestArticle.slug)}`
 
 export default function App() {
+  // The page is client-rendered, so the browser's native hash scroll runs before the sections exist.
+  useEffect(() => {
+    if (window.location.hash) document.querySelector(window.location.hash)?.scrollIntoView()
+  }, [])
+
   return (
     <>
       <SiteHeader page="home" />
