@@ -3,6 +3,7 @@ import { SiteHeader } from '@/components/SiteHeader'
 import { TeachesWord } from '@/components/TeachesWord'
 import { articles } from '@/data/articles'
 import { companies } from '@/data/companies'
+import { testimonials } from '@/data/testimonials'
 
 const latestArticle = articles.reduce((latest, article) =>
   article.dateIso > latest.dateIso ? article : latest,
@@ -72,6 +73,31 @@ export default function App() {
                 <a href={c.href} aria-label={c.name}>
                   <img src={c.src} alt="" width={200} height={200} />
                 </a>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section className="rail section" id="testimonials">
+          <div className="section-head">
+            <p className="section-label">Testimonials</p>
+          </div>
+          <ul className="testimonials">
+            {testimonials.map((t) => (
+              <li key={t.name}>
+                <figure>
+                  <blockquote>
+                    <p>{t.quote}</p>
+                  </blockquote>
+                  <div className="testimonial-head">
+                    <img src={t.photo.src} alt={t.photo.alt} width={52} height={52} />
+                    <div className="testimonial-meta">
+                      <span className="testimonial-name">{t.name}</span>
+                      {t.role ? <span className="testimonial-role">{t.role}</span> : null}
+                      {t.relation ? <span className="testimonial-relation">{t.relation}</span> : null}
+                    </div>
+                  </div>
+                </figure>
               </li>
             ))}
           </ul>

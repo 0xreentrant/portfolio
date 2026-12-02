@@ -28,6 +28,7 @@ export function SiteHeader({ page }: { page: Page }) {
           </a>
           <a href={sectionHref(page, '#about')}>About</a>
           <a href={sectionHref(page, '#companies')}>Companies</a>
+          <a href={sectionHref(page, '#testimonials')}>Testimonials</a>
           <a href="/articles.html" aria-current={page === 'articles' ? 'page' : undefined}>
             Articles
           </a>

@@ -328,6 +328,73 @@ p {
   outline: none;
 }
 
+.testimonials {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--rule);
+}
+
+.testimonials li {
+  border-bottom: 1px solid var(--rule);
+}
+
+.testimonials figure {
+  margin: 0;
+  padding: 28px 0;
+  display: grid;
+  gap: 16px;
+}
+
+.testimonials blockquote {
+  margin: 0;
+  padding: 0;
+  max-width: 40rem;
+}
+
+.testimonials blockquote p {
+  margin: 0;
+  font-size: var(--text-lg);
+  line-height: 1.55;
+  color: var(--muted-soft);
+}
+
+.testimonial-head {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-width: 0;
+}
+
+.testimonial-head img {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid var(--rule);
+}
+
+.testimonial-meta {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+
+.testimonial-name {
+  font-size: var(--text-lg);
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--foreground);
+}
+
+.testimonial-role,
+.testimonial-relation {
+  font-size: var(--text-sm);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
 .contact-band {
   padding-block: var(--space-section);
   background: var(--surface);
