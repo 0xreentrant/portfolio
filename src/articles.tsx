@@ -11,6 +11,16 @@ function articleHref(slug: string) {
   return `/articles.html?slug=${encodeURIComponent(slug)}`
 }
 
+function setMeta(attr: 'property' | 'name', key: string, content: string) {
+  let el = document.querySelector<HTMLMetaElement>(`meta[${attr}="${key}"]`)
+  if (!el) {
+    el = document.createElement('meta')
+    el.setAttribute(attr, key)
+    document.head.appendChild(el)
+  }
+  el.content = content
+}
+
 function ArticlesIndex() {
   return (
     <main className="rail section" id="main">
@@ -55,7 +65,20 @@ function ArticleDetail({ slug }: { slug: string }) {
 
   useEffect(() => {
     if (!article) return
-    document.title = `${article.title} | Alexander Perez`
+    const title = `${article.title} | Alexander Perez`
+    document.title = title
+    const image = article.cover?.src ?? article.thumbnail?.src ?? '/og-image.png'
+    const imageUrl = `${window.location.origin}${image}`
+    setMeta('name', 'description', article.dek ?? '')
+    setMeta('property', 'og:type', 'article')
+    setMeta('property', 'og:title', title)
+    setMeta('property', 'og:description', article.dek ?? '')
+    setMeta('property', 'og:url', window.location.href)
+    setMeta('property', 'og:image', imageUrl)
+    if (article.dateIso) setMeta('property', 'article:published_time', article.dateIso)
+    setMeta('name', 'twitter:title', title)
+    setMeta('name', 'twitter:description', article.dek ?? '')
+    setMeta('name', 'twitter:image', imageUrl)
   }, [article])
 
   if (!article) {
