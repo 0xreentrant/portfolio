@@ -12,7 +12,7 @@ export const testimonials: Testimonial[] = [
     role: "Interim CTO at Revolve",
     photo: { src: "/photos/shane-runquist.jpg", alt: "Shane Runquist" },
     quote:
-      "I can highly recommend Alex's AI consulting services. Our 1-on-1 session helped me upskill my use of today's tools and walked through a specific task: research a startup and prepare me for their open CTO position. Besides kick-starting the research and effectively preparing me for a discussion with the founders, Alex guided my approach to AI in general. Which model to use for which tasks, and why? How to reduce token usage? What prompting techniques will get the results you want? Alex can quickly help you optimize your work flow with a direct and friendly approach.",
+      "I can highly recommend Alex's AI services. Our 1-on-1 session helped me upskill my use of today's tools and walked through a specific task: research a startup and prepare me for their open CTO position. Besides kick-starting the research and effectively preparing me for a discussion with the founders, Alex guided my approach to AI in general. Which model to use for which tasks, and why? How to reduce token usage? What prompting techniques will get the results you want? Alex can quickly help you optimize your work flow with a direct and friendly approach.",
   },
   {
     name: "Tim Andes",

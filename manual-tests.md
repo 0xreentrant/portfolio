@@ -7,6 +7,14 @@
 - [ ] From articles, About, Companies, and Contact land on the matching home sections.
 - [ ] Browser tab shows the animated Elmo GIF favicon on home and articles.
 
+## About
+
+- [ ] Home About section reads the Denver, startups, government contract, and DeFi sentences, then ends with "Focused on building for people, their needs, and with purpose."
+
+## Testimonials
+
+- [ ] Home Testimonials section shows Shane Runquist first with quote opening "I can highly recommend Alex's AI services." and photo, name, and role.
+
 ## Articles
 
 - [ ] Home Writing shows the newest piece (December 1, 2026 Qalm built) with date, title, and dek, in the column under "Notes on...". "Read the articles" is white. The preview opens that article. The right-aligned "Read more" link and "Read the articles" both open the index.

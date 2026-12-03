@@ -52,9 +52,8 @@ export default function App() {
             <p className="section-label">Info</p>
             <p className="prose">
               I'm Alex Perez, based in Denver. I've launched startups, delivered a
-              $2.5M government contract, and broken DeFi systems for a living. The
-              through-line is translation: what the tools actually do, in language
-              that sticks for HR, Ops, and L&D teams - never instead of them.
+              $2.5M government contract, and broken DeFi systems for a living. Focused on
+              building for people, their needs, and with purpose.
             </p>
           </div>
         </section>
