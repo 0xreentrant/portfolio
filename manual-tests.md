@@ -29,6 +29,12 @@
 - [ ] The Qalm launches piece shows the "A quieter place to work" cover image above its body, with alt text describing the cover.
 - [ ] The articles index shows a full-height cover thumbnail for each covered piece (Qalm built, Qalm launches, Blake P3-P1) to the left of its date, title, and dek, with the image proportional and not squashed. The Qalm built thumbnail is a still frame from the friction-free webp (the animation loops to near-empty frames), and its detail page shows no cover image above the body.
 
+## Work History
+
+- [ ] Work history is linked from home and articles; `/work-history/` marks Work history as the current page, and section links return to the matching home sections.
+- [ ] The timeline shows Fact and Impact for each role; Haxal contains dated Lumena Labs, 3xcalibur, and security-auditing engagements. 3xcalibur and AITV (Agentcoin) explain their runway exits.
+- [ ] At a 390px viewport, date periods stack above their role details without horizontal overflow.
+
 ## Deploy
 
 - [ ] A push to `main` publishes https://gitresethard.com and https://www.gitresethard.com. https://iknowai.co still loads.

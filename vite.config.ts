@@ -17,6 +17,7 @@ export default defineConfig({
       input: {
         main: path.resolve(root, 'index.html'),
         articles: path.resolve(root, 'articles.html'),
+        workHistory: path.resolve(root, 'work-history/index.html'),
       },
     },
   },
