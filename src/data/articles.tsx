@@ -774,7 +774,7 @@ export const articles: Article[] = [
     title: 'I built Qalm for overwhelmed, neurodivergent talent',
     dateLabel: 'December 1, 2026',
     dateIso: '2026-12-01',
-    dek: 'Qalm was built to allow the talent and skills of neurodivergent workers to shine. No fancy colors, no streaks. Just what\'s necessary to do. Everything else that could get in the way disappears.',
+    dek: '',
     thumbnail: qalmBuiltThumbnail,
     body: <QalmBuiltBody />,
   },
