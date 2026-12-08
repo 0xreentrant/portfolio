@@ -48,7 +48,7 @@ function QalmBuiltBody() {
   return (
     <>
       <p>
-        Qalm was built to allow the talent and skills of neurodivergent workers to shine. No
+        <a href="https://qalm.work">Qalm</a> was built to allow the talent and skills of neurodivergent workers to shine. No
         fancy colors, no streaks. Just what&apos;s necessary to do. Everything else that could get
         in the way disappears.
       </p>
@@ -201,7 +201,7 @@ function QalmBuiltBody() {
       </ul>
       <h2>Qalm, the gentle assistant</h2>
       <p>
-        Qalm is the app, and it&apos;s the AI agent that the app uses to help unstick and clarify
+        <a href="https://qalm.work">Qalm</a> is the app, and it&apos;s the AI agent that the app uses to help unstick and clarify
         work. If you&apos;ve used ChatGPT, you&apos;ll understand how to use the AI chat. Just talk
         to it naturally and it will attempt to help with any concern. I reach for it when I have a
         rough idea for a task but need to break it down into concrete steps, or figure how it fits
