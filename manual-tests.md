@@ -32,7 +32,7 @@
 ## Work History
 
 - [ ] Work history is linked from home and articles; `/work-history/` marks Work history as the current page, and section links return to the matching home sections.
-- [ ] The timeline shows Fact and Impact for each role; Haxal contains dated Lumena Labs, 3xcalibur, security-auditing, and DataAnnotation engagements. 3xcalibur and AITV (Agentcoin) explain their runway exits.
+- [ ] The timeline shows Fact and Impact for each role except Haxal. Haxal has a line naming six companies (DataAnnotation included) and a bullet list. Below the bullets, iknowai.co is Haxal's one nested entry, with its name, dates, title, Fact and Impact, inset behind a violet rule. Haxal ends the timeline as the current job, with AITV (Agentcoin) before it. Adeptry, Canvs AI, and AITV show a Left line below Impact, and the other entries have none. Adeptry's reads "Had to close business due to funding." Canvs AI's reads "COVID-19 forced layoffs." AITV's has the runway sentence. Haxal has no runway text. The page has no intro text between the Work History heading and the timeline.
 - [ ] At a 390px viewport, date periods stack above their role details without horizontal overflow.
 
 ## Deploy

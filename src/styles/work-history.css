@@ -8,29 +8,14 @@
   margin-bottom: clamp(2rem, 4vw, 3.5rem);
 }
 
-.work-history__context {
-  max-width: 64ch;
-  margin: 1.75rem 0 0;
-  padding-top: 1.25rem;
-  border-top: 1px solid var(--rule);
-  color: var(--muted-soft);
-  font-size: var(--text-lg);
-  line-height: 1.55;
-}
-
-.work-history__timeline,
-.work-history__engagements {
+.work-history__timeline {
   margin: 0;
   padding: 0;
   list-style: none;
-}
-
-.work-history__timeline {
   border-top: 1px solid var(--rule);
 }
 
-.work-history__entry,
-.work-history__engagement {
+.work-history__entry {
   display: grid;
   grid-template-columns: minmax(9rem, 0.28fr) minmax(0, 1fr);
   gap: clamp(1.25rem, 3vw, 3rem);
@@ -73,11 +58,39 @@
   font-weight: 400;
 }
 
-.work-history__content p {
+.work-history__content p,
+.work-history__highlights {
   max-width: 70ch;
   margin: 0.75rem 0 0;
   color: var(--muted-soft);
   font-size: var(--text-lg);
+  line-height: 1.55;
+}
+
+.work-history__highlights {
+  padding-left: 1.25rem;
+  list-style: disc;
+}
+
+.work-history__highlights li + li {
+  margin-top: 0.5rem;
+}
+
+.work-history__highlights li::marker {
+  color: var(--accent-violet);
+}
+
+.work-history__venture {
+  margin-top: 1.5rem;
+  padding-left: 1.25rem;
+  border-left: 1px solid var(--accent-violet);
+}
+
+.work-history__venture-name {
+  margin: 0;
+  color: var(--foreground);
+  font-size: var(--text-lg);
+  font-weight: 500;
   line-height: 1.55;
 }
 
@@ -89,25 +102,8 @@
   text-transform: uppercase;
 }
 
-.work-history__engagements {
-  margin-top: 1.5rem;
-  border-top: 1px solid var(--rule);
-}
-
-.work-history__engagement {
-  grid-template-columns: minmax(8rem, 0.28fr) minmax(0, 1fr);
-  gap: clamp(1rem, 2.5vw, 2rem);
-  padding: 1.5rem 0;
-}
-
-.work-history__engagement:last-child {
-  padding-bottom: 0;
-  border-bottom: 0;
-}
-
 @media (max-width: 40em) {
-  .work-history__entry,
-  .work-history__engagement {
+  .work-history__entry {
     grid-template-columns: minmax(0, 1fr);
     gap: 0.5rem;
   }

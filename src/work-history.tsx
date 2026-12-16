@@ -12,22 +12,13 @@ type Period = {
   note?: string
 }
 
-type Engagement = {
-  name: string
-  period: Period
-  fact: string
-  impact: string
-}
+type Outcome = { fact: string; impact: string; left?: string }
 
-type WorkEntry = {
-  id: string
-  period: Period
-  role: string
-  organization: string
-  fact: string
-  impact: string
-  engagements?: Engagement[]
-}
+type Role = { period: Period; role: string; organization: string }
+
+type WorkEntry = Role & { id: string } & (
+  Outcome | { summary: string; highlights: string[]; venture: Role & Outcome }
+)
 
 const entries: WorkEntry[] = [
   {
@@ -62,11 +53,12 @@ const entries: WorkEntry[] = [
   },
   {
     id: 'adeptry',
-    period: { start: '2017-04', startLabel: 'Apr 2017', end: '2018-06', endLabel: 'Jun 2018' },
+    period: { start: '2017-04', startLabel: 'Apr 2017', end: '2018-11', endLabel: 'Nov 2018' },
     role: 'Founder',
     organization: 'Adeptry',
     fact: 'Founded a software agency and delivered tailored client solutions.',
     impact: 'Delivered a multimedia-embeddable PDF editor for UNYP and an MVP for What the Fashion in India within three months.',
+    left: 'Had to close business due to funding.',
   },
   {
     id: 'canvs-ai',
@@ -75,50 +67,7 @@ const entries: WorkEntry[] = [
     organization: 'Canvs AI',
     fact: 'Moved into the Lead Engineer role within six months, overseeing a team working on frontend and REST API design.',
     impact: 'Stabilized the product, improving user experience and system reliability.',
-  },
-  {
-    id: 'haxal',
-    period: { start: '2020-08', startLabel: 'Aug 2020', endLabel: 'Present' },
-    role: 'Founder, Full Stack Engineer, Security Researcher',
-    organization: 'Haxal LTD',
-    fact: 'Founded a boutique agency, working across full-stack engineering and software security for Code4rena, Lumena Labs, 3xcalibur, ZetaChain, zkSync, and DataAnnotation.',
-    impact: 'Delivered features for a $2.5M SBIR contract and security audits that identified and mitigated vulnerabilities.',
-    engagements: [
-      {
-        name: 'Lumena Labs',
-        period: { start: '2020-08', startLabel: 'Aug 2020', end: '2021-09', endLabel: 'Sep 2021' },
-        fact: 'Built a UI service layer for hardware sensors and a biological data model, and delivered features for a $2.5M SBIR contract.',
-        impact: 'Increased query speed by 30% and reduced deployment time by 90%, contributing to full contract payment.',
-      },
-      {
-        name: '3xcalibur',
-        period: {
-          start: '2022-02',
-          startLabel: 'Feb 2022',
-          end: '2022-12',
-          endLabel: 'Dec 2022',
-        },
-        fact: 'Coordinated product, engineering, and stakeholder delivery through the launch of a crypto asset exchange.',
-        impact: 'The exchange received $4.5M in launch deposits. The company ran out of runway during the sector collapse.',
-      },
-      {
-        name: 'Security auditing',
-        period: { start: '2022-12', startLabel: 'Dec 2022', end: '2025-05', endLabel: 'May 2025' },
-        fact: 'Audited currency and data flows across Solidity, Rust, and Go codebases, plus gRPC APIs.',
-        impact: 'Identified and mitigated vulnerabilities in financial applications.',
-      },
-      {
-        name: 'DataAnnotation',
-        period: {
-          start: '2025-01',
-          startLabel: 'Jan 2025',
-          endLabel: 'Present',
-          note: 'Concurrent role',
-        },
-        fact: 'Rated AI response accuracy and evaluated inference capabilities across frontier models.',
-        impact: 'Worked with stakeholders to define dimensions for evaluating model performance.',
-      },
-    ],
+    left: 'COVID-19 forced layoffs.',
   },
   {
     id: 'aitv',
@@ -132,15 +81,31 @@ const entries: WorkEntry[] = [
     role: 'Senior Full Stack Engineer',
     organization: 'AITV (Agentcoin)',
     fact: 'Built full-stack code and backend infrastructure for a streaming platform powered by AI agents.',
-    impact: 'Resolved network failures within two weeks and improved distributed-system reliability within three months. The platform had over $4M in tokens sold and value staked. The company ran out of runway during the sector collapse.',
+    impact: 'Resolved network failures within two weeks and improved distributed-system reliability within three months. The platform had over $4M in tokens sold and value staked.',
+    left: 'AITV (Agentcoin) ran out of runway during a severe sector downturn.',
   },
   {
-    id: 'iknowai',
-    period: { start: '2026-04', startLabel: 'Apr 2026', endLabel: 'Present' },
-    role: 'Founder, Adoption Program and Readiness Platform',
-    organization: 'iknowai.co',
-    fact: 'Built a self-serve AI readiness assessment within three months, improving report delivery and guiding clients through targeted implementation paths.',
-    impact: 'Ran 1,000+ discovery-first outreach touches over eight weeks with about a 5% reply rate, and led executive working sessions on practical AI adoption.',
+    id: 'haxal',
+    period: { start: '2020-08', startLabel: 'Aug 2020', endLabel: 'Present' },
+    role: 'Founder, Full Stack Engineer, Security Researcher',
+    organization: 'Haxal LTD',
+    summary: 'Boutique agency for Code4rena, Lumena Labs, 3xcalibur, ZetaChain, zkSync, and DataAnnotation.',
+    highlights: [
+      'Coordinated delivery of a crypto asset exchange from prototype through launch on a daily release cadence, reaching $4.5M in deposits at launch.',
+      'Led UX interviews to set delivery priorities and reduced reported UX friction by 70% in six weeks.',
+      'Built a UI service layer for real-time hardware sensor and biological data, increasing query speed by 30%.',
+      'Delivered features for a $2.5M SBIR contract, contributing to full payment.',
+      'Automated installation for non-technical staff, reducing deployment time by 90%.',
+      'Audited currency and data flows in Solidity, Rust, and Go codebases and gRPC APIs; identified and mitigated vulnerabilities.',
+      'Evaluated agentic tool use and production failure modes in DataAnnotation\'s evaluation harness.',
+    ],
+    venture: {
+      period: { start: '2026-04', startLabel: 'Apr 2026', endLabel: 'Present' },
+      role: 'Founder, Adoption Program and Readiness Platform',
+      organization: 'iknowai.co',
+      fact: 'Built a self-serve AI readiness assessment within three months, improving report delivery and guiding clients through targeted implementation paths.',
+      impact: 'Ran 1,000+ discovery-first outreach touches over eight weeks with about a 5% reply rate, and led executive working sessions on practical AI adoption.',
+    },
   },
 ]
 
@@ -155,6 +120,16 @@ function WorkPeriod({ period }: { period: Period }) {
   )
 }
 
+function FactImpact({ fact, impact, left }: Outcome) {
+  return (
+    <>
+      <p><span className="work-history__label">Fact</span> {fact}</p>
+      <p><span className="work-history__label">Impact</span> {impact}</p>
+      {left ? <p><span className="work-history__label">Left</span> {left}</p> : null}
+    </>
+  )
+}
+
 function WorkHistoryPage() {
   return (
     <>
@@ -163,17 +138,11 @@ function WorkHistoryPage() {
         <article className="work-history__article" aria-labelledby="work-history-title">
           <header className="work-history__intro">
             <h1 className="article-index-title" id="work-history-title">Work History</h1>
-            <p className="article-index-lede">
-              A chronological view of my engineering, security, and AI work, including the scope and outcomes of each role.
-            </p>
-            <p className="work-history__context">
-              3xcalibur and AITV (Agentcoin) ran out of runway during a severe sector downturn. The entries below separate those company outcomes from the work delivered.
-            </p>
           </header>
 
           <ol
             className="work-history__timeline"
-            aria-label="Work history in chronological order"
+            aria-label="Work history, ending with the current job"
             role="list"
           >
             {entries.map((entry) => (
@@ -184,26 +153,24 @@ function WorkHistoryPage() {
                     {entry.role}
                     <span className="work-history__organization">{entry.organization}</span>
                   </h2>
-                  <p><span className="work-history__label">Fact</span> {entry.fact}</p>
-                  <p><span className="work-history__label">Impact</span> {entry.impact}</p>
-                  {entry.engagements ? (
-                    <ol
-                      className="work-history__engagements"
-                      aria-label="Dated Haxal engagements"
-                      role="list"
-                    >
-                      {entry.engagements.map((engagement) => (
-                        <li className="work-history__engagement" key={engagement.name}>
-                          <WorkPeriod period={engagement.period} />
-                          <div className="work-history__content">
-                            <h3 className="work-history__role">{engagement.name}</h3>
-                            <p><span className="work-history__label">Fact</span> {engagement.fact}</p>
-                            <p><span className="work-history__label">Impact</span> {engagement.impact}</p>
-                          </div>
-                        </li>
-                      ))}
-                    </ol>
-                  ) : null}
+                  {'highlights' in entry ? (
+                    <>
+                      <p>{entry.summary}</p>
+                      <ul className="work-history__highlights">
+                        {entry.highlights.map((highlight) => (
+                          <li key={highlight}>{highlight}</li>
+                        ))}
+                      </ul>
+                      <div className="work-history__venture">
+                        <h3 className="work-history__venture-name">{entry.venture.organization}</h3>
+                        <WorkPeriod period={entry.venture.period} />
+                        <p>{entry.venture.role}</p>
+                        <FactImpact fact={entry.venture.fact} impact={entry.venture.impact} />
+                      </div>
+                    </>
+                  ) : (
+                    <FactImpact fact={entry.fact} impact={entry.impact} left={entry.left} />
+                  )}
                 </div>
               </li>
             ))}
