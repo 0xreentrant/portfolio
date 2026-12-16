@@ -38,3 +38,7 @@ jobs:
           remote_host: ${{ secrets.DROPLET_HOST }}
           remote_user: deployer
           remote_key: ${{ secrets.DROPLET_SSH_KEY }}
+
+      # deployer cannot change nginx, so this only detects drift. Fix: README, "nginx and caching".
+      - name: Check live cache headers
+        run: node scripts/check-cache-headers.mjs

@@ -38,3 +38,4 @@
 ## Deploy
 
 - [ ] A push to `main` publishes https://gitresethard.com and https://www.gitresethard.com. https://iknowai.co still loads.
+- [ ] `node scripts/check-cache-headers.mjs` passes, and after a deploy an ordinary visit (no hard reload) shows the new build.
