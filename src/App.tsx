@@ -33,7 +33,7 @@ export default function App() {
                 <span className="mute">experienced.</span>
               </h1>
               <p className="lede">
-                Empathetic and end-user oriented. 15+ years shipping products and owning development, end-to-end.
+                Empathetic and end-user oriented. 10+ years shipping products and owning development, end-to-end.
               </p>
             </div>
             <div className="portrait">
@@ -51,7 +51,7 @@ export default function App() {
           <div className="bio-grid">
             <p className="section-label">Info</p>
             <p className="prose">
-              I'm Alex Perez, based in Denver. I've launched startups, delivered a
+              I'm Alex Perez, based in Denver. I've launched startups, contributed to a
               $2.5M government contract, and broken DeFi systems for a living. Focused on
               building for people, their needs, and with purpose.
             </p>

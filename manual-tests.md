@@ -32,7 +32,7 @@
 ## Work History
 
 - [ ] Work history is linked from home and articles; `/work-history/` marks Work history as the current page, and section links return to the matching home sections.
-- [ ] The timeline shows Fact and Impact for each role; Haxal contains dated Lumena Labs, 3xcalibur, and security-auditing engagements. 3xcalibur and AITV (Agentcoin) explain their runway exits.
+- [ ] The timeline shows Fact and Impact for each role; Haxal contains dated Lumena Labs, 3xcalibur, security-auditing, and DataAnnotation engagements. 3xcalibur and AITV (Agentcoin) explain their runway exits.
 - [ ] At a 390px viewport, date periods stack above their role details without horizontal overflow.
 
 ## Deploy
