@@ -7,6 +7,10 @@
 - [ ] From articles, About, Companies, and Contact land on the matching home sections.
 - [ ] Browser tab shows the animated Elmo GIF favicon on home and articles.
 
+## Home
+
+- [ ] At 320, 340, 360, 375 and 390px, home does not scroll sideways during any of the six hero word animations. The hero words, portrait, and email stay inside the screen, with the email on one line.
+
 ## About
 
 - [ ] Home About section reads the Denver, startups, government contract, and DeFi sentences, then ends with "Focused on building for people, their needs, and with purpose."

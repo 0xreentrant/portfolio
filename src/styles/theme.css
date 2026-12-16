@@ -146,7 +146,8 @@ p {
 .h1 {
   margin: 0;
   max-width: 11em;
-  font-size: var(--text-5xl);
+  /* Keep "experienced." inside the column on the narrowest phones. */
+  font-size: min(var(--text-5xl), 15.2vw);
   font-weight: 500;
   line-height: 0.9;
   letter-spacing: -0.04em;
@@ -175,6 +176,7 @@ p {
   flex-direction: column;
   justify-content: center;
   padding-block: 48px var(--space-section);
+  overflow-x: clip;
 }
 
 .hero-grid {
@@ -416,7 +418,8 @@ p {
 }
 
 .mail {
-  font-size: var(--text-3xl);
+  font-size: min(var(--text-3xl), 6.3vw);
+  overflow-wrap: anywhere;
   font-weight: 400;
   color: var(--muted);
   transition: color 0.2s var(--ease);

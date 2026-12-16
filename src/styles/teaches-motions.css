@@ -98,12 +98,19 @@
     transform: scale(1);
   }
   42% {
-    letter-spacing: 0.14em;
+    letter-spacing: var(--tracking-peak, 0.14em);
     transform: scale(1.02);
   }
   100% {
     letter-spacing: -0.04em;
     transform: scale(1);
+  }
+}
+
+/* The full pulse runs off the screen below 540px, so shrink it there. */
+@media (max-width: 540px) {
+  .anim-word {
+    --tracking-peak: -0.01em;
   }
 }
 
